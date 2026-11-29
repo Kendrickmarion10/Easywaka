@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#08090b">
+<meta name="description" content="EasyWaka — premium car rentals made simple. Find the right vehicle for every journey.">
+<title>EasyWaka — Drive Your Way</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#08090b;--panel:#111317;--panel2:#171a20;--line:rgba(255,255,255,.09);--text:#f4f3ef;--muted:#9297a1;--gold:#d4ad68;--gold2:#f0d39a;--red:#d84c42;--radius:22px;--max:1200px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;overflow-x:hidden}a{color:inherit;text-decoration:none}button,input,select{font:inherit}button{cursor:pointer}.container{width:min(var(--max),calc(100% - 48px));margin:auto}.eyebrow{color:var(--gold);font-size:.72rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase}.section{padding:110px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:28px;margin-bottom:38px}.section-head h2{font:800 clamp(2rem,4vw,3.4rem)/1.05 Manrope,sans-serif;letter-spacing:-.055em;margin:12px 0 0}.section-head p{max-width:420px;color:var(--muted);line-height:1.7;margin:0}.btn{border:0;border-radius:999px;padding:14px 22px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;gap:10px;transition:.25s}.btn-primary{background:var(--gold);color:#17130d}.btn-primary:hover{background:var(--gold2);transform:translateY(-2px)}.btn-outline{border:1px solid var(--line);background:transparent;color:var(--text)}.btn-outline:hover{border-color:var(--gold);color:var(--gold)}.topbar{height:82px;position:fixed;z-index:50;inset:0 0 auto;background:rgba(8,9,11,.78);backdrop-filter:blur(18px);border-bottom:1px solid rgba(255,255,255,.06)}.nav{height:100%;display:flex;align-items:center;justify-content:space-between}.brand{font:800 1.45rem Manrope,sans-serif;letter-spacing:-.06em}.brand span{color:var(--gold)}.nav-links{display:flex;gap:30px;color:#c4c5c8;font-size:.88rem}.nav-links a:hover{color:var(--gold)}.nav-actions{display:flex;align-items:center;gap:12px}.menu-btn{display:none;background:none;color:white;border:0;font-size:1.5rem}
+.hero-scroll{height:205vh;position:relative;background:#050607}.hero-sticky{position:sticky;top:0;height:100svh;min-height:650px;overflow:hidden;display:flex;align-items:center;isolation:isolate}.hero-sticky:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 63%,rgba(35,37,41,.24),transparent 48%),linear-gradient(180deg,rgba(4,5,6,.15),rgba(4,5,6,.18) 60%,#08090b);z-index:-1}.hero-copy{position:absolute;z-index:3;top:17%;left:max(24px,calc((100% - var(--max))/2));max-width:560px;pointer-events:none}.hero-copy .eyebrow{display:inline-flex;align-items:center;gap:10px}.hero-copy .eyebrow:before{content:"";width:26px;height:1px;background:var(--gold)}.hero-copy h1{font:800 clamp(3.2rem,7vw,6.8rem)/.96 Manrope,sans-serif;letter-spacing:-.075em;margin:22px 0}.hero-copy h1 em{font-style:normal;color:var(--gold)}.hero-copy p{max-width:390px;color:#b7bac0;line-height:1.7;font-size:1.02rem}.hero-cta{pointer-events:auto;display:flex;gap:12px;margin-top:28px}.hero-car-wrap{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;z-index:1}.hero-car-wrap canvas{width:100%;height:100%;display:block;object-fit:contain}.hero-bottom{position:absolute;z-index:4;bottom:32px;left:0;right:0;display:flex;align-items:center;justify-content:space-between;color:#8e929a;font-size:.75rem;letter-spacing:.13em;text-transform:uppercase}.scroll-cue{display:flex;align-items:center;gap:12px}.scroll-line{width:58px;height:1px;background:var(--gold);position:relative;overflow:hidden}.scroll-line:after{content:"";position:absolute;inset:0;background:white;transform:translateX(-100%);animation:lineMove 1.8s infinite}@keyframes lineMove{to{transform:translateX(100%)}}.frame-count{font-variant-numeric:tabular-nums}.booking-float{position:relative;z-index:8;margin-top:-1px}.booking-panel{background:#f1eee7;color:#171717;border-radius:20px;padding:22px;box-shadow:0 24px 80px rgba(0,0,0,.3)}.booking-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}.booking-top strong{font:800 1.1rem Manrope}.booking-top span{font-size:.78rem;color:#777}.booking-grid{display:grid;grid-template-columns:1.1fr 1fr 1fr 1fr auto;gap:10px}.field{min-width:0}.field label{display:block;color:#777;font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;margin:0 0 8px}.field input,.field select{width:100%;height:48px;border:1px solid #dedbd3;border-radius:10px;background:#fff;color:#202020;padding:0 12px;outline:none}.field input:focus,.field select:focus{border-color:#b58b4b}.booking-grid .btn{align-self:end;height:48px;white-space:nowrap}
+.trust-strip{padding:35px 0 15px;color:#777d86}.trust-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.trust-item{display:flex;align-items:center;gap:10px;font-size:.83rem}.trust-item b{color:#d8d9dc;font-weight:600}.trust-dot{width:6px;height:6px;border-radius:50%;background:var(--gold)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}.filter{border:1px solid var(--line);background:transparent;color:#aeb2ba;padding:10px 17px;border-radius:999px;font-size:.82rem}.filter.active,.filter:hover{background:var(--gold);border-color:var(--gold);color:#17130d;font-weight:700}.type-tabs{display:flex;gap:22px;overflow:auto;white-space:nowrap;border-bottom:1px solid var(--line);margin-bottom:28px}.type-tabs button{background:none;border:0;color:#828792;padding:12px 0 15px;position:relative}.type-tabs button.active{color:white}.type-tabs button.active:after{content:"";position:absolute;bottom:-1px;left:0;right:0;height:2px;background:var(--gold)}.fleet-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.car-card{background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:.3s}.car-card:hover{transform:translateY(-5px);border-color:rgba(212,173,104,.4)}.car-photo{height:210px;background:linear-gradient(135deg,#202329,#111317);position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}.car-photo img{width:100%;height:100%;object-fit:cover}.car-photo .placeholder-car{font-size:5rem;opacity:.5;filter:grayscale(1)}.car-tag{position:absolute;top:14px;left:14px;background:rgba(8,9,11,.78);border:1px solid var(--line);padding:7px 10px;border-radius:99px;font-size:.68rem;color:var(--gold2)}.car-body{padding:20px}.car-title-row{display:flex;justify-content:space-between;gap:12px;align-items:start}.car-title{font:700 1.12rem Manrope;margin:0}.car-sub{color:var(--muted);font-size:.76rem;margin-top:5px}.price{font:800 1.25rem Manrope;color:var(--gold);white-space:nowrap}.price small{display:block;text-align:right;color:#858a94;font:400 .68rem 'DM Sans'}.specs{display:flex;flex-wrap:wrap;gap:12px 16px;padding:17px 0;margin:17px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);color:#a6aab2;font-size:.74rem}.specs span{display:flex;gap:6px;align-items:center}.car-actions{display:flex;gap:9px}.car-actions .btn{flex:1;padding:11px 13px;font-size:.8rem}.more-row{text-align:center;margin-top:28px}.hidden-card{display:none}
+.value-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.value-card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:25px}.value-icon{width:46px;height:46px;border-radius:14px;background:rgba(212,173,104,.12);display:grid;place-items:center;color:var(--gold);font-size:1.25rem;margin-bottom:24px}.value-card h3{font:700 1rem Manrope;margin:0 0 10px}.value-card p{color:var(--muted);font-size:.85rem;line-height:1.65;margin:0}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;position:relative}.step{padding:28px;background:linear-gradient(145deg,#15181e,#0e1014);border:1px solid var(--line);border-radius:18px;position:relative}.step-no{font:800 3rem Manrope;color:rgba(212,173,104,.25);letter-spacing:-.08em}.step h3{font:700 1.15rem Manrope;margin:15px 0 9px}.step p{color:var(--muted);line-height:1.7;font-size:.88rem;margin:0}.step-arrow{position:absolute;right:-19px;top:50%;z-index:2;color:var(--gold);font-size:1.5rem}
+.locations-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:18px}.map-card{min-height:350px;border-radius:20px;border:1px solid var(--line);background:radial-gradient(circle at 50% 45%,rgba(212,173,104,.14),transparent 35%),linear-gradient(135deg,#171a20,#0d0f13);position:relative;overflow:hidden;padding:28px}.map-card:before,.map-card:after{content:"";position:absolute;border:1px solid rgba(212,173,104,.12);border-radius:50%;width:430px;height:430px;left:50%;top:50%;transform:translate(-50%,-50%)}.map-card:after{width:270px;height:270px}.map-label{position:absolute;z-index:2;background:#20242b;border:1px solid var(--line);border-radius:10px;padding:10px 13px;font-size:.76rem}.map-label b{display:block;color:var(--gold2);margin-bottom:3px}.map-label small{color:#969ba5}.map-label.one{top:22%;left:12%}.map-label.two{top:48%;right:10%}.map-label.three{bottom:16%;left:34%}.location-list{display:grid;gap:12px}.location-card{padding:20px;border:1px solid var(--line);border-radius:16px;background:var(--panel);display:flex;align-items:center;justify-content:space-between}.location-card h3{font:700 1rem Manrope;margin:0 0 5px}.location-card p{color:var(--muted);font-size:.78rem;margin:0}.location-card span{color:var(--gold);font-size:1.3rem}
+.offer{padding:0 0 110px}.offer-panel{border-radius:24px;overflow:hidden;background:linear-gradient(105deg,rgba(9,10,12,.96),rgba(9,10,12,.72)),radial-gradient(circle at 85% 50%,rgba(212,173,104,.28),transparent 40%),#24201a;border:1px solid rgba(212,173,104,.25);padding:48px;display:flex;justify-content:space-between;align-items:center;gap:28px;position:relative}.offer-panel:after{content:"✦";position:absolute;right:25%;top:15%;font-size:9rem;color:rgba(212,173,104,.07)}.offer-copy{position:relative;z-index:1}.offer-copy h2{font:800 clamp(2rem,4vw,3.4rem)/1.04 Manrope;letter-spacing:-.06em;margin:14px 0}.offer-copy p{color:#b0b2b7;max-width:520px;line-height:1.7}.offer-code{position:relative;z-index:1;border:1px dashed rgba(240,211,154,.5);border-radius:16px;padding:20px 28px;text-align:center;min-width:190px}.offer-code small{display:block;color:#aaa;font-size:.7rem;letter-spacing:.15em}.offer-code strong{display:block;color:var(--gold2);font:800 1.5rem Manrope;margin:7px 0}.offer-code span{font-size:.72rem;color:#aaa}
+.reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.review{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:25px}.stars{color:var(--gold);letter-spacing:.12em}.review blockquote{padding:0;margin:18px 0;color:#d4d6da;line-height:1.75;font-size:.91rem}.reviewer{display:flex;align-items:center;gap:12px}.avatar{width:38px;height:38px;border-radius:50%;background:#30343c;display:grid;place-items:center;color:var(--gold2);font-weight:700}.reviewer b{display:block;font-size:.83rem}.reviewer small{color:var(--muted);font-size:.72rem}
+.final-cta{padding:0 0 100px}.cta-panel{background:var(--gold);color:#18140e;border-radius:22px;padding:45px;display:flex;align-items:center;justify-content:space-between;gap:25px}.cta-panel h2{font:800 clamp(2rem,4vw,3.4rem)/1.02 Manrope;letter-spacing:-.06em;margin:0 0 10px}.cta-panel p{margin:0;color:#54452d}.cta-panel .btn{background:#17130d;color:#f4e9d5}
+.footer{border-top:1px solid var(--line);padding:55px 0 28px;background:#060708}.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:35px}.footer-brand p{max-width:280px;color:var(--muted);line-height:1.7;font-size:.85rem}.footer h4{font:700 .85rem Manrope;margin:0 0 18px}.footer-links{display:grid;gap:12px;color:var(--muted);font-size:.82rem}.footer-links a:hover{color:var(--gold)}.copyright{border-top:1px solid var(--line);margin-top:42px;padding-top:22px;color:#777d86;font-size:.75rem;display:flex;justify-content:space-between;gap:15px}
+.toast{position:fixed;bottom:25px;left:50%;transform:translate(-50%,20px);background:#f2eee6;color:#171717;padding:13px 18px;border-radius:12px;box-shadow:0 10px 35px #0008;z-index:100;opacity:0;pointer-events:none;transition:.3s;font-size:.85rem}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:900px){.nav-links{display:none;position:absolute;top:81px;left:0;right:0;padding:24px;background:#0b0c0f;flex-direction:column;border-bottom:1px solid var(--line)}.nav-links.open{display:flex}.menu-btn{display:block}.nav-actions>.btn{display:none}.booking-grid{grid-template-columns:repeat(2,1fr)}.booking-grid .btn{grid-column:span 2}.fleet-grid{grid-template-columns:repeat(2,1fr)}.value-grid{grid-template-columns:repeat(2,1fr)}.locations-grid{grid-template-columns:1fr}.footer-grid{grid-template-columns:repeat(2,1fr)}.hero-copy{top:15%;max-width:500px}.hero-copy h1{font-size:clamp(3rem,9vw,5.2rem)}.hero-car-wrap canvas{height:85%;align-self:flex-end}}
+@media(max-width:600px){.container{width:calc(100% - 34px)}.topbar{height:72px}.nav-links{top:71px}.brand{font-size:1.3rem}.hero-scroll{height:175vh}.hero-sticky{min-height:620px;align-items:flex-start}.hero-copy{top:15%;left:20px;right:20px}.hero-copy h1{font-size:3.5rem;margin:16px 0}.hero-copy p{font-size:.88rem;max-width:310px}.hero-cta{margin-top:18px}.hero-cta .btn{padding:12px 15px;font-size:.8rem}.hero-car-wrap{align-items:flex-end}.hero-car-wrap canvas{height:64%;width:120%;max-width:none;transform:translateY(-8%)}.hero-bottom{bottom:20px;left:20px;right:20px;font-size:.62rem}.section{padding:76px 0}.section-head{display:block;margin-bottom:28px}.section-head p{margin-top:15px;font-size:.88rem}.booking-panel{padding:17px;border-radius:16px}.booking-top span{display:none}.booking-grid{grid-template-columns:1fr 1fr;gap:10px}.field input,.field select{height:45px;font-size:.82rem}.booking-grid .btn{grid-column:span 2}.trust-inner{gap:14px}.trust-item{font-size:.72rem}.fleet-grid{grid-template-columns:1fr}.car-photo{height:220px}.value-grid{grid-template-columns:1fr 1fr;gap:10px}.value-card{padding:17px}.value-card p{font-size:.78rem}.value-icon{margin-bottom:17px}.steps{grid-template-columns:1fr}.step-arrow{display:none}.map-card{min-height:300px}.map-label{font-size:.68rem}.map-label.one{left:5%}.map-label.two{right:4%}.offer{padding-bottom:75px}.offer-panel{padding:27px;display:block}.offer-code{margin-top:25px;width:max-content}.reviews-grid{grid-template-columns:1fr}.cta-panel{padding:30px;display:block}.cta-panel .btn{margin-top:22px}.footer-grid{grid-template-columns:1fr 1fr;gap:28px 18px}.footer-brand{grid-column:span 2}.copyright{display:block;line-height:1.8}.copyright span{display:block}.type-tabs{gap:18px}.filter{padding:9px 13px;font-size:.75rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<header class="topbar">
+ <div class="container nav">
+  <a class="brand" href="#home">easy<span>waka</span><i style="color:var(--gold);font-style:normal">.</i></a>
+  <nav class="nav-links" id="navLinks"><a href="#fleet">Our fleet</a><a href="#why">Why EasyWaka</a><a href="#how">How it works</a><a href="#locations">Locations</a><a href="#reviews">Reviews</a></nav>
+  <div class="nav-actions"><a class="btn btn-primary" href="#booking">Book a car <span>↗</span></a><button class="menu-btn" id="menuBtn" aria-label="Open navigation">☰</button></div>
+ </div>
+</header>
+
+<main id="home">
+<section class="hero-scroll" id="heroSequence">
+ <div class="hero-sticky">
+  <div class="hero-copy">
+   <div class="eyebrow">Your journey, your way</div>
+   <h1>Drive beyond<br>the <em>ordinary.</em></h1>
+   <p>Find the right ride for every road. Seamless bookings, clear prices and the freedom to move on your terms.</p>
+   <div class="hero-cta"><a class="btn btn-primary" href="#booking">Find your ride ↗</a><a class="btn btn-outline" href="#fleet">Explore fleet</a></div>
+  </div>
+  <div class="hero-car-wrap"><canvas id="carCanvas" aria-label="Car rotating from front view to side profile as you scroll"></canvas></div>
+  <div class="hero-bottom container"><span class="scroll-cue"><span class="scroll-line"></span> Scroll to explore</span><span class="frame-count" id="frameCount">01 / 150</span></div>
+ </div>
+</section>
+
+<div class="container booking-float" id="booking">
+ <div class="booking-panel">
+  <div class="booking-top"><strong>Where are you headed?</strong><span>Plan your next trip in a few clicks</span></div>
+  <form id="bookingForm" class="booking-grid">
+   <div class="field"><label for="pickup">Pick-up location</label><select id="pickup" required><option value="">Choose location</option><option>Ibadan</option><option>Lagos</option><option>Abuja</option><option>Other / delivery request</option></select></div>
+   <div class="field"><label for="pickupDate">Pick-up date</label><input id="pickupDate" type="date" required></div>
+   <div class="field"><label for="returnDate">Return date</label><input id="returnDate" type="date" required></div>
+   <div class="field"><label for="carType">Vehicle type</label><select id="carType"><option>Any vehicle</option><option>Economy</option><option>SUV</option><option>Luxury</option><option>Van / Minibus</option><option>Electric</option></select></div>
+   <button class="btn btn-primary" type="submit">Search cars <span>→</span></button>
+  </form>
+ </div>
+</div>
+<div class="container trust-strip"><div class="trust-inner"><div class="trust-item"><span class="trust-dot"></span><b>Clear, upfront pricing</b></div><div class="trust-item"><span class="trust-dot"></span><b>Flexible rental periods</b></div><div class="trust-item"><span class="trust-dot"></span><b>Support when you need it</b></div><div class="trust-item"><span class="trust-dot"></span><b>Rides for every kind of trip</b></div></div></div>
+
+<section class="section" id="fleet">
+ <div class="container">
+  <div class="section-head"><div><div class="eyebrow">Find your perfect match</div><h2>Featured fleet<span style="color:var(--gold)">.</span></h2></div><p>From everyday city drives to extra-roomy road trips, explore a ride that fits your plans.</p></div>
+  <div class="filters" id="categoryFilters"><button class="filter active" data-category="All">All vehicles</button><button class="filter" data-category="Economy">Economy</button><button class="filter" data-category="SUV">SUV</button><button class="filter" data-category="Luxury">Luxury</button><button class="filter" data-category="Van / Minibus">Van / Minibus</button><button class="filter" data-category="Electric">Electric</button></div>
+  <div class="type-tabs" id="typeTabs"><button class="active" data-type="All">All types</button><button data-type="SUV">SUV</button><button data-type="Sedan">Sedan</button><button data-type="Minibus">Minibus</button><button data-type="Hatchback">Hatchback</button><button data-type="Electric">Electric</button></div>
+  <div class="fleet-grid" id="fleetGrid">
+   <article class="car-card" data-category="Economy" data-type="Sedan"><div class="car-photo"><span class="placeholder-car">🚘</span><span class="car-tag">Everyday favourite</span></div><div class="car-body"><div class="car-title-row"><div><h3 class="car-title">Toyota Corolla</h3><div class="car-sub">2022 model or similar</div></div><div class="price">₦45,000<small>per day · demo rate</small></div></div><div class="specs"><span>♙ 5 seats</span><span>▣ 2 bags</span><span>⚙ Automatic</span><span>❄ AC</span></div><div class="car-actions"><button class="btn btn-primary select-car" data-car="Toyota Corolla">Select vehicle</button><button class="btn btn-outline details-btn">Details</button></div></div></article>
+   <article class="car-card" data-category="SUV" data-type="SUV"><div class="car-photo"><span class="placeholder-car">🚙</span><span class="car-tag">Room for more</span></div><div class="car-body"><div class="car-title-row"><div><h3 class="car-title">Toyota RAV4</h3><div class="car-sub">2021 model or similar</div></div><div class="price">₦75,000<small>per day · demo rate</small></div></div><div class="specs"><span>♙ 5 seats</span><span>▣ 3 bags</span><span>⚙ Automatic</span><span>⛽ Petrol · AC</span></div><div class="car-actions"><button class="btn btn-primary select-car" data-car="Toyota RAV4">Select vehicle</button><button class="btn btn-outline details-btn">Details</button></div></div></article>
+   <article class="car-card" data-category="Luxury" data-type="Sedan"><div class="car-photo"><span class="placeholder-car">🚘</span><span class="car-tag">Executive comfort</span></div><div class="car-body"><div class="car-title-row"><div><h3 class="car-title">Mercedes-Benz E-Class</h3><div class="car-sub">2020 model or similar</div></div><div class="price">₦180,000<small>per day · demo rate</small></div></div><div class="specs"><span>♙ 5 seats</span><span>▣ 3 bags</span><span>⚙ Automatic</span><span>⛽ Petrol · AC</span></div><div class="car-actions"><button class="btn btn-primary select-car" data-car="Mercedes-Benz E-Class">Select vehicle</button><button class="btn btn-outline details-btn">Details</button></div></div></article>
+   <article class="car-card" data-category="Van / Minibus" data-type="Minibus"><div class="car-photo"><span class="placeholder-car">🚐</span><span class="car-tag">Group travel</span></div><div class="car-body"><div class="car-title-row"><div><h3 class="car-title">Toyota Hiace</h3><div class="car-sub">Model year or similar</div></div><div class="price">₦130,000<small>per day · demo rate</small></div></div><div class="specs"><span>♙ 14 seats</span><span>▣ 6 bags</span><span>⚙ Manual / Auto</span><span>⛽ Diesel · AC</span></div><div class="car-actions"><button class="btn btn-primary select-car" data-car="Toyota Hiace">Select vehicle</button><button class="btn btn-outline details-btn">Details</button></div></div></article>
+   <article class="car-card" data-category="Economy" data-type="Hatchback"><div class="car-photo"><span class="placeholder-car">🚗</span><span class="car-tag">City friendly</span></div><div class="car-body"><div class="car-title-row"><div><h3 class="car-title">Kia Picanto</h3><div class="car-sub">2021 model or similar</div></div><div class="price">₦35,000<small>per day · demo rate</small></div></div><div class="specs"><span>♙ 4 seats</span><span>▣ 1 bag</span><span>⚙ Automatic</span><span>⛽ Petrol · AC</span></div><div class="car-actions"><button class="btn btn-primary select-car" data-car="Kia Picanto">Select vehicle</button><button class="btn btn-outline details-btn">Details</button></div></div></article>
+   <article class="car-card" data-category="Electric" data-type="Electric"><div class="car-photo"><span class="placeholder-car">⚡</span><span class="car-tag">Electric option</span></div><div class="car-body"><div class="car-title-row"><div><h3 class="car-title">Electric sedan</h3><div class="car-sub">Subject to local availability</div></div><div class="price">Ask us<small>availability-based</small></div></div><div class="specs"><span>♙ 5 seats</span><span>▣ 2 bags</span><span>⚙ Automatic</span><span>⚡ Electric · AC</span></div><div class="car-actions"><button class="btn btn-primary select-car" data-car="Electric sedan">Enquire</button><button class="btn btn-outline details-btn">Details</button></div></div></article>
+  </div>
+  <div class="more-row"><button class="btn btn-outline" id="moreCars">More options <span>＋</span></button></div>
+ </div>
+</section>
+
+<section class="section" id="why" style="background:#0b0d10">
+ <div class="container"><div class="section-head"><div><div class="eyebrow">The EasyWaka difference</div><h2>Good trips start<br>with a better rental.</h2></div><p>We believe renting a car should feel straightforward from the first search to the final drop-off.</p></div>
+ <div class="value-grid">
+  <div class="value-card"><div class="value-icon">◈</div><h3>No surprise costs</h3><p>See the rental price and understand any extras before you confirm. No last-minute mystery fees.</p></div>
+  <div class="value-card"><div class="value-icon">↺</div><h3>Flexible changes</h3><p>Ask about rescheduling and cancellation options before booking. Terms are shown clearly at confirmation.</p></div>
+  <div class="value-card"><div class="value-icon">✆</div><h3>Support on the road</h3><p>Get in touch with the team when you need help with your booking or rental journey.</p></div>
+  <div class="value-card"><div class="value-icon">⌖</div><h3>Convenient collection</h3><p>Choose a pickup point or request delivery to an eligible airport, hotel or address.</p></div>
+ </div></div>
+</section>
+
+<section class="section" id="how"><div class="container">
+ <div class="section-head"><div><div class="eyebrow">Three simple steps</div><h2>From search to street.</h2></div><p>A smoother rental experience, without the complicated process.</p></div>
+ <div class="steps">
+  <div class="step"><div class="step-no">01</div><h3>Search & choose</h3><p>Enter your pickup location and dates, then choose the vehicle that suits your trip and budget.</p><span class="step-arrow">→</span></div>
+  <div class="step"><div class="step-no">02</div><h3>Verify & confirm</h3><p>Share the required driver's licence details, review the rental terms and confirm your booking.</p><span class="step-arrow">→</span></div>
+  <div class="step"><div class="step-no">03</div><h3>Pick up & drive</h3><p>Meet at your agreed collection point or arrange eligible delivery. Then enjoy the journey.</p></div>
+ </div>
+</div></section>
+
+<section class="section" id="locations" style="background:#0b0d10"><div class="container">
+ <div class="section-head"><div><div class="eyebrow">Where will we meet you?</div><h2>Pickup made convenient.</h2></div><p>Illustrative coverage areas for this website demo. Confirm actual service zones and delivery availability before publishing.</p></div>
+ <div class="locations-grid">
+  <div class="map-card"><div class="map-label one"><b>Ibadan</b><small>City pickup · by request</small></div><div class="map-label two"><b>Lagos</b><small>Airport / city · by request</small></div><div class="map-label three"><b>Abuja</b><small>City pickup · by request</small></div></div>
+  <div class="location-list">
+   <div class="location-card"><div><h3>Airport collection</h3><p>Coordinate a pickup around your arrival time.</p></div><span>✈</span></div>
+   <div class="location-card"><div><h3>City-centre pickup</h3><p>Choose an agreed meeting point in your city.</p></div><span>⌖</span></div>
+   <div class="location-card"><div><h3>Hotel & address delivery</h3><p>Ask about delivery to eligible locations.</p></div><span>⌂</span></div>
+  </div>
+ </div>
+</div></section>
+
+<section class="offer"><div class="container"><div class="offer-panel">
+ <div class="offer-copy"><div class="eyebrow">Seasonal driving, better value</div><h2>Make room for<br>Christmas plans.</h2><p>Planning a festive visit, family trip or longer stay? Ask about seasonal rates and extended rental packages.</p><a href="#booking" class="btn btn-primary">Explore holiday rentals ↗</a></div>
+ <div class="offer-code"><small>CHRISTMAS SPECIAL</small><strong>Seasonal deals</strong><span>Ask for current availability</span></div>
+</div></div></section>
+
+<section class="section" id="reviews"><div class="container">
+ <div class="section-head"><div><div class="eyebrow">The journey matters</div><h2>Kind words from the road.</h2></div><p>Sample testimonial layout — replace these illustrative quotes with genuine, permission-approved renter feedback before launch.</p></div>
+ <div class="reviews-grid">
+  <article class="review"><div class="stars">★★★★★</div><blockquote>“The booking process was straightforward and the car made our weekend plans much easier.”</blockquote><div class="reviewer"><div class="avatar">AO</div><div><b>Sample renter</b><small>Weekend trip · Toyota Corolla</small></div></div></article>
+  <article class="review"><div class="stars">★★★★★</div><blockquote>“Having a clear pickup arrangement took a lot of stress out of getting around the city.”</blockquote><div class="reviewer"><div class="avatar">TM</div><div><b>Sample renter</b><small>City travel · SUV</small></div></div></article>
+  <article class="review"><div class="stars">★★★★★</div><blockquote>“We needed extra seats for a group outing. The minibus option was exactly what we were looking for.”</blockquote><div class="reviewer"><div class="avatar">IK</div><div><b>Sample renter</b><small>Group outing · Minibus</small></div></div></article>
+ </div>
+</div></section>
+
+<section class="final-cta"><div class="container"><div class="cta-panel"><div><h2>Your next journey<br>starts here.</h2><p>Choose your ride and let’s get you moving.</p></div><a href="#booking" class="btn">Book your EasyWaka ride ↗</a></div></div></section>
+</main>
+
+<footer class="footer"><div class="container">
+ <div class="footer-grid">
+  <div class="footer-brand"><a class="brand" href="#home">easy<span>waka</span><i style="color:var(--gold);font-style:normal">.</i></a><p>Thoughtful car rentals for everyday movement, special occasions and everything in between.</p></div>
+  <div><h4>Explore</h4><div class="footer-links"><a href="#fleet">Our fleet</a><a href="#why">Why EasyWaka</a><a href="#how">How it works</a><a href="#locations">Pickup locations</a></div></div>
+  <div><h4>Get started</h4><div class="footer-links"><a href="#booking">Book a car</a><a href="#fleet">Rental options</a><a href="#booking">Long-term rentals</a><a href="#reviews">Reviews</a></div></div>
+  <div><h4>Contact</h4><div class="footer-links"><a href="#booking">Booking enquiries</a><a href="#booking">Customer support</a><a href="#home">Instagram</a><a href="#home">Facebook</a></div></div>
+ </div>
+ <div class="copyright"><span>© <span id="year"></span> EasyWaka. All rights reserved.</span><span>Drive your way. Arrive your way.</span></div>
+</div></footer>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+(() => {
+ const FRAME_COUNT = 150;
+ const FRAME_PATH = i => `assets/frames/ezgif-frame-${String(i).padStart(3,'0')}.jpg`;
+ const canvas = document.getElementById('carCanvas');
+ const ctx = canvas.getContext('2d', { alpha: false });
+ const counter = document.getElementById('frameCount');
+ const images = new Array(FRAME_COUNT);
+ let loaded = 0, currentFrame = 0, raf = 0;
+ const dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+ function resizeCanvas(){
+   const rect = canvas.getBoundingClientRect();
+   canvas.width = Math.round(rect.width * dpr);
+   canvas.height = Math.round(rect.height * dpr);
+   drawFrame(currentFrame);
+ }
+ function drawFrame(index){
+   const img = images[index];
+   if(!img || !img.complete || !img.naturalWidth) return;
+   const w=canvas.width, h=canvas.height;
+   ctx.fillStyle='#050607'; ctx.fillRect(0,0,w,h);
+   const scale=Math.min(w/img.naturalWidth,h/img.naturalHeight);
+   const dw=img.naturalWidth*scale, dh=img.naturalHeight*scale;
+   ctx.drawImage(img,(w-dw)/2,(h-dh)/2,dw,dh);
+   counter.textContent=`${String(index+1).padStart(2,'0')} / ${FRAME_COUNT}`;
+ }
+ function loadFrame(i){
+   if(i<0 || i>=FRAME_COUNT || images[i]) return;
+   const img=new Image();
+   img.decoding='async';
+   img.onload=()=>{loaded++; if(i===currentFrame) drawFrame(i);};
+   img.src=FRAME_PATH(i+1);
+   images[i]=img;
+ }
+ function updateFromScroll(){
+   const section=document.getElementById('heroSequence');
+   const rect=section.getBoundingClientRect();
+   const travel=section.offsetHeight-window.innerHeight;
+   const progress=Math.max(0,Math.min(1,-rect.top/Math.max(1,travel)));
+   const next=Math.round(progress*(FRAME_COUNT-1));
+   if(next!==currentFrame){
+     currentFrame=next;
+     loadFrame(next);
+     drawFrame(next);
+     // Keep nearby frames ready without loading the entire sequence at once.
+     for(let n=Math.max(0,next-2);n<=Math.min(FRAME_COUNT-1,next+5);n++) loadFrame(n);
+   }
+ }
+ function onScroll(){if(!raf) raf=requestAnimationFrame(()=>{updateFromScroll();raf=0;});}
+ for(let i=0;i<Math.min(12,FRAME_COUNT);i++) loadFrame(i);
+ images[0] && (images[0].onload=()=>{loaded++;drawFrame(0);});
+ window.addEventListener('scroll',onScroll,{passive:true});
+ window.addEventListener('resize',resizeCanvas);
+ resizeCanvas(); updateFromScroll();
+
+ // Mobile navigation
+ document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('navLinks').classList.toggle('open'));
+ document.querySelectorAll('#navLinks a').forEach(a=>a.addEventListener('click',()=>document.getElementById('navLinks').classList.remove('open')));
+
+ // Fleet category and body-type filters work together.
+ let activeCategory='All', activeType='All';
+ const cards=[...document.querySelectorAll('.car-card')];
+ function filterCars(){
+   cards.forEach(card=>{
+     const categoryMatch=activeCategory==='All'||card.dataset.category===activeCategory;
+     const typeMatch=activeType==='All'||card.dataset.type===activeType;
+     card.style.display=categoryMatch&&typeMatch?'':'none';
+   });
+ }
+ document.querySelectorAll('#categoryFilters button').forEach(btn=>btn.addEventListener('click',()=>{
+   document.querySelectorAll('#categoryFilters button').forEach(b=>b.classList.remove('active'));
+   btn.classList.add('active'); activeCategory=btn.dataset.category; filterCars();
+ }));
+ document.querySelectorAll('#typeTabs button').forEach(btn=>btn.addEventListener('click',()=>{
+   document.querySelectorAll('#typeTabs button').forEach(b=>b.classList.remove('active'));
+   btn.classList.add('active'); activeType=btn.dataset.type; filterCars();
+ }));
+ document.getElementById('moreCars').addEventListener('click',()=>{
+   showToast('More vehicle listings can be added here when your live fleet is connected.');
+ });
+ document.querySelectorAll('.select-car').forEach(btn=>btn.addEventListener('click',()=>{
+   document.getElementById('carType').value=btn.dataset.car;
+   document.getElementById('booking').scrollIntoView({behavior:'smooth'});
+   showToast(`${btn.dataset.car} selected — complete your booking search above.`);
+ }));
+ document.querySelectorAll('.details-btn').forEach(btn=>btn.addEventListener('click',()=>{
+   const name=btn.closest('.car-card').querySelector('.car-title').textContent;
+   showToast(`${name}: contact the team to confirm exact model, features and availability.`);
+ }));
+ // Booking is a front-end demo: it validates and prepares the enquiry but does not submit to a server.
+ document.getElementById('bookingForm').addEventListener('submit',e=>{
+   e.preventDefault();
+   const start=document.getElementById('pickupDate').value, end=document.getElementById('returnDate').value;
+   if(end<start){showToast('Return date must be on or after the pickup date.');return;}
+   const details={
+     location:document.getElementById('pickup').value,
+     pickup:start,return:end,vehicle:document.getElementById('carType').value
+   };
+   showToast(`Search ready: ${details.vehicle} · ${details.location}. Connect a booking backend to receive enquiries.`);
+ });
+ const today=new Date().toISOString().split('T')[0];
+ document.getElementById('pickupDate').min=today;
+ document.getElementById('returnDate').min=today;
+ document.getElementById('pickupDate').addEventListener('change',e=>{document.getElementById('returnDate').min=e.target.value;});
+ document.getElementById('year').textContent=new Date().getFullYear();
+ let toastTimer;
+ function showToast(message){
+   const toast=document.getElementById('toast'); toast.textContent=message; toast.classList.add('show');
+   clearTimeout(toastTimer); toastTimer=setTimeout(()=>toast.classList.remove('show'),3600);
+ }
+})();
+</script>
+</body>
+</html>
